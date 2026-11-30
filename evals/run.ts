@@ -78,20 +78,39 @@ function result(c: SynthesisCase, run: CaseRun, calls: readonly RecordedCall[]):
   }
 }
 
+/**
+ * A failed reading the model is not to blame for: the network dropped, the API
+ * was overloaded. The app's own failures (an answer cut off, refused, or of the
+ * wrong shape) say something about the model and are kept; these are not, so a
+ * run that ends in one is tried again and never recorded or scored.
+ */
+const MODEL_FAILURE = /did not match|truncated|declined|no text content|cited none/
+const notTheModel = (run: CaseRun) => run.failed && !run.errors.some(e => MODEL_FAILURE.test(e))
+
+/** How many times a case is tried, at most, for each run asked: the rest is the network's. */
+const ATTEMPTS_PER_RUN = 3
+
 async function liveCase(c: SynthesisCase, real: ModelClient, repeat: number): Promise<CaseResult> {
   const runs: RunResult[] = []
   const recorded: Cassette['runs'][number][] = []
-  for (let i = 0; i < repeat; i++) {
+  for (let attempt = 1; runs.length < repeat && attempt <= repeat * ATTEMPTS_PER_RUN; attempt++) {
     const calls: RecordedCall[] = []
     let step: ReadingStep = 'read'
     const client = recordingClient(real, call => calls.push(call), () => step)
-    process.stdout.write(`  ${c.id}${repeat > 1 ? ` (run ${i + 1}/${repeat})` : ''}… `)
+    process.stdout.write(`  ${c.id}${repeat > 1 ? ` (run ${runs.length + 1}/${repeat})` : ''}… `)
     const run = await runCase(c, callModelWith(client), s => { step = s })
     const r = result(c, run, calls)
+    if (notTheModel(run)) {
+      console.log(`not scored, tried again: ${run.errors[0] ?? 'failed'}`)
+      await new Promise(done => setTimeout(done, 5000))
+      continue
+    }
     console.log(`${r.calls} calls, $${r.costUsd.toFixed(4)}, ${(run.wallMs / 1000).toFixed(1)} s${run.failed ? ', FAILED' : ''}`)
     runs.push(r)
     recorded.push({ calls, stepMs: run.stepMs, wallMs: run.wallMs })
   }
+  // Nothing got through: the recording there was is left as it was.
+  if (runs.length === 0) return caseResult(c, 'unreachable', [])
   const cassette: Cassette = { case: c.id, recordedAt: new Date().toISOString(), runs: recorded }
   writeFileSync(cassetteFile(c.id), JSON.stringify(cassette, null, 1) + '\n')
   return caseResult(c, 'scored', runs)

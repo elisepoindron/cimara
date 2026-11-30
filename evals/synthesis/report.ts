@@ -25,7 +25,7 @@ export interface RunResult {
   readonly errors: readonly string[]
 }
 
-export type CaseStatus = 'scored' | 'stale' | 'unrecorded'
+export type CaseStatus = 'scored' | 'stale' | 'unrecorded' | 'unreachable'
 
 export interface CaseResult {
   readonly id: string
@@ -123,8 +123,9 @@ export function markdown(cases: readonly CaseResult[], summary: Summary, baselin
 
   const notScored = cases.filter(c => c.status !== 'scored')
   if (notScored.length > 0) {
-    out.push('> **Not scored.** ' + notScored.map(c => `\`${c.id}\` (${c.status === 'stale'
-      ? 'stale: a request changed since it was recorded' : 'never recorded'})`).join(', ')
+    const why = { stale: 'stale: a request changed since it was recorded', unrecorded: 'never recorded',
+      unreachable: 'the API could not be reached', scored: '' }
+    out.push('> **Not scored.** ' + notScored.map(c => `\`${c.id}\` (${why[c.status]})`).join(', ')
       + '. Record them with `npm run eval -- --live`.', '')
   }
   const failed = scored.flatMap(c => c.runs.filter(r => r.failed).map(() => c.id))
