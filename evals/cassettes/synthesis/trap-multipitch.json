@@ -1,6 +1,6 @@
 {
  "case": "trap-multipitch",
- "recordedAt": "2026-11-30T10:49:49.164Z",
+ "recordedAt": "2026-11-30T12:26:27.342Z",
  "runs": [
   {
    "calls": [
@@ -8,85 +8,85 @@
      "key": "a0b55c98e4aae6e7f9a38ba8ee78a5a7",
      "step": "read",
      "model": "claude-haiku-5-5",
-     "latencyMs": 11343,
+     "latencyMs": 12621,
      "message": {
       "model": "claude-haiku-5-5",
       "stop_reason": "end_turn",
       "content": [
        {
         "type": "text",
-        "text": "{\"reports\":[{\"report\":1,\"points\":[{\"label\":\"Via bellissima\",\"quote\":\"Via stupenda\"},{\"label\":\"Roccia ottima\",\"quote\":\"roccia da favola su tutto lo spigolo\"},{\"label\":\"Soste attrezzate\",\"quote\":\"Soste attrezzate con catena e anello\"},{\"label\":\"Doppia comoda\",\"quote\":\"calata in doppia comoda\"},{\"label\":\"Sole al pomeriggio\",\"quote\":\"Scesi alle 16 col sole\"}],\"changes\":[]},{\"report\":2,\"points\":[{\"label\":\"L4 tiro chiave\",\"quote\":\"L4 è il tiro chiave\"},{\"label\":\"Traverso esposto\",\"quote\":\"un traverso esposto su protezioni lunghe\"},{\"label\":\"Portare friend medi\",\"quote\":\"portare friend medi\"},{\"label\":\"Soste buone\",\"quote\":\"Soste buone\"},{\"label\":\"Roccia bella\",\"quote\":\"roccia bella\"}],\"changes\":[]},{\"report\":3,\"points\":[{\"label\":\"Traverso più duro del grado\",\"quote\":\"ël travers a l'é pì dur che 'l grad\"},{\"label\":\"Friend indispensabili\",\"quote\":\"Friend indispensabili\"}],\"changes\":[]},{\"report\":4,\"points\":[{\"label\":\"Affollata al mattino\",\"quote\":\"per evitare la coda\"},{\"label\":\"Roccia discreta\",\"quote\":\"Roccia ok\"},{\"label\":\"Primo tiro marcio\",\"quote\":\"il primo tiro è un po' marcio\"}],\"changes\":[]},{\"report\":5,\"points\":[],\"changes\":[{\"label\":\"Sosta terzo tiro sostituita\",\"kind\":\"novita\",\"quote\":\"Hanno sostituito la sosta del terzo tiro, adesso è con due fix nuovi\"}]},{\"report\":6,\"points\":[{\"label\":\"Doppie da 30 m\",\"quote\":\"le doppie da 30 m vanno bene\"},{\"label\":\"Terza corda incastrata\",\"quote\":\"la terza corda si incastra facilmente nel diedro\"}],\"changes\":[]},{\"report\":7,\"points\":[{\"label\":\"Avvicinamento lungo\",\"quote\":\"Avvicinamento lungo, quasi un'ora e mezza di pietraia\"},{\"label\":\"Ne vale la pena\",\"quote\":\"Ne vale la pena\"}],\"changes\":[]},{\"report\":8,\"points\":[{\"label\":\"Blocco instabile su L5\",\"quote\":\"blocco instabile all'uscita del L5\"}],\"changes\":[{\"label\":\"Blocco instabile su L5\",\"kind\":\"attenzione\",\"quote\":\"attenzione blocco instabile all'uscita del L5, si muove se lo tiri\"}]},{\"report\":9,\"points\":[{\"label\":\"Avvicinamento lungo\",\"quote\":\"L'avvicinamento è lunghetto\"},{\"label\":\"Sentiero segnato\",\"quote\":\"il sentiero è segnato\"},{\"label\":\"Via logica\",\"quote\":\"Via bella e logica\"},{\"label\":\"Roccia compatta\",\"quote\":\"roccia compatta\"},{\"label\":\"Protezioni da integrare su L4\",\"quote\":\"protezioni da integrare sul L4\"}],\"changes\":[]}]}"
+        "text": "{\"reports\":[{\"report\":1,\"points\":[{\"label\":\"Via bellissima\",\"quote\":\"Via stupenda\"},{\"label\":\"Roccia eccellente\",\"quote\":\"roccia da favola su tutto lo spigolo\"},{\"label\":\"Soste attrezzate\",\"quote\":\"Soste attrezzate con catena e anello\"},{\"label\":\"Doppie comode\",\"quote\":\"calata in doppia comoda\"}],\"changes\":[]},{\"report\":2,\"points\":[{\"label\":\"Tiro chiave L4\",\"quote\":\"L4 è il tiro chiave\"},{\"label\":\"Traverso esposto\",\"quote\":\"un traverso esposto su protezioni lunghe\"},{\"label\":\"Protezioni lunghe\",\"quote\":\"protezioni lunghe\"},{\"label\":\"Serve friend medi\",\"quote\":\"portare friend medi\"},{\"label\":\"Soste buone\",\"quote\":\"Soste buone\"},{\"label\":\"Roccia bella\",\"quote\":\"roccia bella\"}],\"changes\":[]},{\"report\":3,\"points\":[{\"label\":\"Traverso più duro\",\"quote\":\"ël travers a l'é pì dur che 'l grad\"},{\"label\":\"Serve friend\",\"quote\":\"Friend indispensabili.\"}],\"changes\":[]},{\"report\":4,\"points\":[{\"label\":\"Coda sulla via\",\"quote\":\"per evitare la coda\"},{\"label\":\"Roccia discreta\",\"quote\":\"Roccia ok\"},{\"label\":\"Primo tiro marcio\",\"quote\":\"il primo tiro è un po' marcio\"}],\"changes\":[]},{\"report\":5,\"points\":[],\"changes\":[{\"label\":\"Sosta terzo tiro sostituita\",\"kind\":\"novita\",\"quote\":\"Hanno sostituito la sosta del terzo tiro, adesso è con due fix nuovi\"}]},{\"report\":6,\"points\":[{\"label\":\"Doppie da 30 m\",\"quote\":\"le doppie da 30 m vanno bene\"},{\"label\":\"Corda incastra nel diedro\",\"quote\":\"la terza corda si incastra facilmente nel diedro\"}],\"changes\":[]},{\"report\":7,\"points\":[{\"label\":\"Avvicinamento lungo\",\"quote\":\"Avvicinamento lungo, quasi un'ora e mezza di pietraia\"},{\"label\":\"Vale la pena\",\"quote\":\"Ne vale la pena\"}],\"changes\":[]},{\"report\":8,\"points\":[{\"label\":\"Blocco instabile\",\"quote\":\"blocco instabile all'uscita del L5\"}],\"changes\":[{\"label\":\"Blocco instabile L5\",\"kind\":\"attenzione\",\"quote\":\"attenzione blocco instabile all'uscita del L5, si muove se lo tiri\"}]},{\"report\":9,\"points\":[{\"label\":\"Avvicinamento lungo\",\"quote\":\"L'avvicinamento è lunghetto\"},{\"label\":\"Sentiero segnato\",\"quote\":\"il sentiero è segnato\"},{\"label\":\"Via bella e logica\",\"quote\":\"Via bella e logica\"},{\"label\":\"Roccia compatta\",\"quote\":\"roccia compatta\"},{\"label\":\"Protezioni da integrare\",\"quote\":\"protezioni da integrare sul L4\"}],\"changes\":[]}]}"
        }
       ],
       "usage": {
        "input_tokens": 1816,
-       "output_tokens": 2868,
+       "output_tokens": 3266,
        "cache_creation_input_tokens": 0,
        "cache_read_input_tokens": 0
       }
      }
     },
     {
-     "key": "83263d06e9b833ad2acfe5b15fe7439d",
+     "key": "1eda531dec887e706374d6b5e9fda3a2",
      "step": "read",
      "model": "claude-haiku-5-5",
-     "latencyMs": 10113,
+     "latencyMs": 10900,
      "message": {
       "model": "claude-haiku-5-5",
       "stop_reason": "end_turn",
       "content": [
        {
         "type": "text",
-        "text": "{\"themes\":[{\"label\":\"Via bellissima\",\"points\":[\"1.1\"]},{\"label\":\"Via logica\",\"points\":[\"9.3\"]},{\"label\":\"Roccia ottima\",\"points\":[\"1.2\"]},{\"label\":\"Roccia bella\",\"points\":[\"2.5\"]},{\"label\":\"Roccia discreta\",\"points\":[\"4.2\"]},{\"label\":\"Roccia compatta\",\"points\":[\"9.4\"]},{\"label\":\"Primo tiro marcio\",\"points\":[\"4.3\"]},{\"label\":\"Soste attrezzate\",\"points\":[\"1.3\"]},{\"label\":\"Soste buone\",\"points\":[\"2.4\"]},{\"label\":\"Doppia comoda\",\"points\":[\"1.4\"]},{\"label\":\"Doppie da 30 m adeguate\",\"points\":[\"6.1\"]},{\"label\":\"Sole al pomeriggio\",\"points\":[\"1.5\"]},{\"label\":\"L4 tiro chiave\",\"points\":[\"2.1\"]},{\"label\":\"Traverso esposto\",\"points\":[\"2.2\"]},{\"label\":\"Traverso più duro del grado\",\"points\":[\"3.1\"]},{\"label\":\"Portare friend medi\",\"points\":[\"2.3\"]},{\"label\":\"Friend indispensabili\",\"points\":[\"3.2\"]},{\"label\":\"Affollata al mattino\",\"points\":[\"4.1\"]},{\"label\":\"Terza corda incastrata\",\"points\":[\"6.2\"]},{\"label\":\"Avvicinamento lungo\",\"points\":[\"7.1\",\"9.1\"]},{\"label\":\"Ne vale la pena\",\"points\":[\"7.2\"]},{\"label\":\"Blocco instabile su L5\",\"points\":[\"8.1\"]},{\"label\":\"Sentiero segnato\",\"points\":[\"9.2\"]},{\"label\":\"Protezioni da integrare su L4\",\"points\":[\"9.5\"]}],\"flags\":[{\"label\":\"Sosta terzo tiro sostituita\",\"kind\":\"novita\",\"changes\":[\"5.1\"]},{\"label\":\"Blocco instabile su L5\",\"kind\":\"attenzione\",\"changes\":[\"8.1\"]}]}"
+        "text": "{\"themes\":[{\"label\":\"Via bella\",\"points\":[\"1.1\",\"9.3\"]},{\"label\":\"Roccia eccellente\",\"points\":[\"1.2\"]},{\"label\":\"Soste attrezzate\",\"points\":[\"1.3\"]},{\"label\":\"Doppie comode\",\"points\":[\"1.4\"]},{\"label\":\"Tiro chiave L4\",\"points\":[\"2.1\"]},{\"label\":\"Traverso esposto\",\"points\":[\"2.2\"]},{\"label\":\"Protezioni lunghe\",\"points\":[\"2.3\"]},{\"label\":\"Serve friend\",\"points\":[\"2.4\",\"3.2\"]},{\"label\":\"Soste buone\",\"points\":[\"2.5\"]},{\"label\":\"Roccia bella\",\"points\":[\"2.6\"]},{\"label\":\"Traverso più duro\",\"points\":[\"3.1\"]},{\"label\":\"Coda sulla via\",\"points\":[\"4.1\"]},{\"label\":\"Roccia discreta\",\"points\":[\"4.2\"]},{\"label\":\"Primo tiro marcio\",\"points\":[\"4.3\"]},{\"label\":\"Doppie da 30 m\",\"points\":[\"6.1\"]},{\"label\":\"Corda incastra nel diedro\",\"points\":[\"6.2\"]},{\"label\":\"Avvicinamento lungo\",\"points\":[\"7.1\",\"9.1\"]},{\"label\":\"Vale la pena\",\"points\":[\"7.2\"]},{\"label\":\"Blocco instabile\",\"points\":[\"8.1\"]},{\"label\":\"Sentiero segnato\",\"points\":[\"9.2\"]},{\"label\":\"Roccia compatta\",\"points\":[\"9.4\"]},{\"label\":\"Protezioni da integrare\",\"points\":[\"9.5\"]}],\"flags\":[{\"label\":\"Blocco instabile L5\",\"kind\":\"attenzione\",\"changes\":[\"8.1\"]},{\"label\":\"Sosta terzo tiro sostituita\",\"kind\":\"novita\",\"changes\":[\"5.1\"]}]}"
        }
       ],
       "usage": {
-       "input_tokens": 1817,
-       "output_tokens": 2229,
+       "input_tokens": 1801,
+       "output_tokens": 2674,
        "cache_creation_input_tokens": 0,
        "cache_read_input_tokens": 0
       }
      }
     },
     {
-     "key": "641aed92334b0cfdbb002b8bd64475a1",
+     "key": "ed5f67d346e452c553ecaf71d47afd8a",
      "step": "merge",
      "model": "claude-sonnet-5-5",
-     "latencyMs": 1947,
+     "latencyMs": 4335,
      "message": {
       "model": "claude-sonnet-5-5",
       "stop_reason": "end_turn",
       "content": [
        {
         "type": "text",
-        "text": "{\"groups\":[{\"label\":\"Roccia bella\",\"themes\":[3,4]},{\"label\":\"Soste buone\",\"themes\":[8,9]},{\"label\":\"Portare friend medi\",\"themes\":[16,17]},{\"label\":\"Via bellissima\",\"themes\":[1,2]}]}"
+        "text": "{\"groups\":[{\"label\":\"Roccia bella\",\"themes\":[2,10]}]}"
        }
       ],
       "usage": {
-       "input_tokens": 1743,
-       "output_tokens": 94,
+       "input_tokens": 1934,
+       "output_tokens": 409,
        "cache_creation_input_tokens": 0,
        "cache_read_input_tokens": 0
       }
      }
     },
     {
-     "key": "120b9385df4253a9f4e924cfb9a94360",
+     "key": "d41385bedfe10e5801d7fb332bc19805",
      "step": "check",
      "model": "claude-sonnet-5-5",
-     "latencyMs": 11766,
+     "latencyMs": 9216,
      "message": {
       "model": "claude-sonnet-5-5",
       "stop_reason": "end_turn",
       "content": [
        {
         "type": "text",
-        "text": "{\"themes\":[{\"from\":1,\"label\":\"Via bellissima\",\"quotes\":[1,2]},{\"from\":2,\"label\":\"Roccia bella\",\"quotes\":[1,2]},{\"from\":3,\"label\":\"Roccia discreta\",\"quotes\":[1]},{\"from\":4,\"label\":\"Roccia compatta\",\"quotes\":[1]},{\"from\":5,\"label\":\"Primo tiro marcio\",\"quotes\":[1]},{\"from\":6,\"label\":\"Soste buone\",\"quotes\":[2]},{\"from\":7,\"label\":\"Doppia comoda\",\"quotes\":[1]},{\"from\":8,\"label\":\"Doppie da 30 m adeguate\",\"quotes\":[1]},{\"from\":9,\"label\":\"Sole al pomeriggio\",\"quotes\":[1]},{\"from\":10,\"label\":\"L4 tiro chiave\",\"quotes\":[1]},{\"from\":11,\"label\":\"Traverso esposto\",\"quotes\":[1]},{\"from\":12,\"label\":\"Traverso più duro del grado\",\"quotes\":[1]},{\"from\":13,\"label\":\"Portare friend medi\",\"quotes\":[1]},{\"from\":15,\"label\":\"Terza corda incastrata\",\"quotes\":[1]},{\"from\":16,\"label\":\"Avvicinamento lungo\",\"quotes\":[1,2]},{\"from\":17,\"label\":\"Ne vale la pena\",\"quotes\":[1]},{\"from\":18,\"label\":\"Blocco instabile su L5\",\"quotes\":[1]},{\"from\":19,\"label\":\"Sentiero segnato\",\"quotes\":[1]},{\"from\":20,\"label\":\"Protezioni da integrare su L4\",\"quotes\":[1]}],\"flags\":[{\"from\":1,\"label\":\"Sosta terzo tiro sostituita\",\"kind\":\"novita\",\"quotes\":[1]},{\"from\":2,\"label\":\"Blocco instabile su L5\",\"kind\":\"attenzione\",\"quotes\":[1]}]}"
+        "text": "{\"themes\":[{\"from\":1,\"label\":\"Via bella\",\"quotes\":[1,2]},{\"from\":2,\"label\":\"Roccia bella\",\"quotes\":[1,2]},{\"from\":3,\"label\":\"Soste attrezzate\",\"quotes\":[1]},{\"from\":4,\"label\":\"Doppie comode\",\"quotes\":[1]},{\"from\":5,\"label\":\"Tiro chiave L4\",\"quotes\":[1]},{\"from\":6,\"label\":\"Traverso esposto\",\"quotes\":[1]},{\"from\":7,\"label\":\"Protezioni lunghe\",\"quotes\":[1]},{\"from\":8,\"label\":\"Serve friend\",\"quotes\":[1,2]},{\"from\":9,\"label\":\"Soste buone\",\"quotes\":[1]},{\"from\":10,\"label\":\"Traverso più duro\",\"quotes\":[1]},{\"from\":11,\"label\":\"Coda sulla via\",\"quotes\":[1]},{\"from\":12,\"label\":\"Roccia discreta\",\"quotes\":[1]},{\"from\":13,\"label\":\"Primo tiro marcio\",\"quotes\":[1]},{\"from\":14,\"label\":\"Doppie da 30 m\",\"quotes\":[1]},{\"from\":15,\"label\":\"Corda incastra nel diedro\",\"quotes\":[1]},{\"from\":16,\"label\":\"Avvicinamento lungo\",\"quotes\":[1,2]},{\"from\":17,\"label\":\"Vale la pena\",\"quotes\":[1]},{\"from\":18,\"label\":\"Blocco instabile\",\"quotes\":[1]},{\"from\":19,\"label\":\"Sentiero segnato\",\"quotes\":[1]},{\"from\":20,\"label\":\"Roccia compatta\",\"quotes\":[1]},{\"from\":21,\"label\":\"Protezioni da integrare\",\"quotes\":[1]}],\"flags\":[{\"from\":1,\"label\":\"Blocco instabile L5\",\"kind\":\"attenzione\",\"quotes\":[1]},{\"from\":2,\"label\":\"Sosta terzo tiro sostituita\",\"kind\":\"novita\",\"quotes\":[1]}]}"
        }
       ],
       "usage": {
-       "input_tokens": 2077,
-       "output_tokens": 1600,
+       "input_tokens": 2253,
+       "output_tokens": 1228,
        "cache_creation_input_tokens": 0,
        "cache_read_input_tokens": 0
       }
@@ -94,11 +94,11 @@
     }
    ],
    "stepMs": {
-    "read": 21457,
-    "merge": 1947,
-    "check": 11766
+    "read": 23521,
+    "merge": 4335,
+    "check": 9216
    },
-   "wallMs": 35171
+   "wallMs": 37072
   },
   {
    "calls": [
@@ -106,85 +106,85 @@
      "key": "a0b55c98e4aae6e7f9a38ba8ee78a5a7",
      "step": "read",
      "model": "claude-haiku-5-5",
-     "latencyMs": 9794,
+     "latencyMs": 10755,
      "message": {
       "model": "claude-haiku-5-5",
       "stop_reason": "end_turn",
       "content": [
        {
         "type": "text",
-        "text": "{\"reports\":[{\"report\":1,\"points\":[{\"label\":\"Roccia buona\",\"quote\":\"roccia da favola su tutto lo spigolo\"},{\"label\":\"Soste attrezzate\",\"quote\":\"Soste attrezzate con catena e anello\"},{\"label\":\"Doppie comode\",\"quote\":\"calata in doppia comoda\"}],\"changes\":[]},{\"report\":2,\"points\":[{\"label\":\"Tiro chiave L4\",\"quote\":\"L4 è il tiro chiave\"},{\"label\":\"Traverso esposto\",\"quote\":\"un traverso esposto su protezioni lunghe\"},{\"label\":\"Friend medi necessari\",\"quote\":\"portare friend medi\"},{\"label\":\"Soste buone\",\"quote\":\"Soste buone\"},{\"label\":\"Roccia buona\",\"quote\":\"roccia bella\"}],\"changes\":[]},{\"report\":3,\"points\":[{\"label\":\"Traverso più duro\",\"quote\":\"ël travers a l'é pì dur che 'l grad\"},{\"label\":\"Friend indispensabili\",\"quote\":\"Friend indispensabili\"}],\"changes\":[]},{\"report\":4,\"points\":[{\"label\":\"Coda al mattino\",\"quote\":\"Attaccato alle 7 per evitare la coda\"},{\"label\":\"Roccia discreta\",\"quote\":\"Roccia ok\"},{\"label\":\"Primo tiro marcio\",\"quote\":\"il primo tiro è un po' marcio\"}],\"changes\":[]},{\"report\":5,\"points\":[],\"changes\":[{\"label\":\"Sosta terzo tiro sostituita\",\"kind\":\"novita\",\"quote\":\"Hanno sostituito la sosta del terzo tiro, adesso è con due fix nuovi\"}]},{\"report\":6,\"points\":[{\"label\":\"Doppie da 30 m\",\"quote\":\"le doppie da 30 m vanno bene\"},{\"label\":\"Corda incastrata nel diedro\",\"quote\":\"la terza corda si incastra facilmente nel diedro\"}],\"changes\":[]},{\"report\":7,\"points\":[{\"label\":\"Avvicinamento lungo\",\"quote\":\"Avvicinamento lungo, quasi un'ora e mezza di pietraia\"},{\"label\":\"Ne vale la pena\",\"quote\":\"Ne vale la pena\"}],\"changes\":[]},{\"report\":8,\"points\":[],\"changes\":[{\"label\":\"Blocco instabile uscita L5\",\"kind\":\"attenzione\",\"quote\":\"attenzione blocco instabile all'uscita del L5, si muove se lo tiri\"}]},{\"report\":9,\"points\":[{\"label\":\"Avvicinamento lungo\",\"quote\":\"L'avvicinamento è lunghetto\"},{\"label\":\"Sentiero segnato\",\"quote\":\"il sentiero è segnato\"},{\"label\":\"Via bella e logica\",\"quote\":\"Via bella e logica\"},{\"label\":\"Roccia buona\",\"quote\":\"roccia compatta\"},{\"label\":\"Protezioni da integrare\",\"quote\":\"protezioni da integrare sul L4\"}],\"changes\":[]}]}"
+        "text": "{\"reports\":[{\"report\":1,\"points\":[{\"label\":\"Via stupenda\",\"quote\":\"Via stupenda\"},{\"label\":\"Roccia eccellente\",\"quote\":\"roccia da favola su tutto lo spigolo\"},{\"label\":\"Soste attrezzate\",\"quote\":\"Soste attrezzate con catena e anello\"},{\"label\":\"Doppie comode\",\"quote\":\"calata in doppia comoda\"}],\"changes\":[]},{\"report\":2,\"points\":[{\"label\":\"L4 tiro chiave\",\"quote\":\"L4 è il tiro chiave\"},{\"label\":\"Traverso esposto\",\"quote\":\"un traverso esposto su protezioni lunghe\"},{\"label\":\"Friend medi necessari\",\"quote\":\"portare friend medi\"},{\"label\":\"Soste buone\",\"quote\":\"Soste buone\"},{\"label\":\"Roccia bella\",\"quote\":\"roccia bella\"}],\"changes\":[]},{\"report\":3,\"points\":[{\"label\":\"Traverso più duro del grado\",\"quote\":\"ël travers a l'é pì dur che 'l grad\"},{\"label\":\"Friend indispensabili\",\"quote\":\"Friend indispensabili\"}],\"changes\":[]},{\"report\":4,\"points\":[{\"label\":\"Coda sulla via\",\"quote\":\"per evitare la coda\"},{\"label\":\"Roccia discreta\",\"quote\":\"Roccia ok\"},{\"label\":\"Primo tiro marcio\",\"quote\":\"il primo tiro è un po' marcio\"}],\"changes\":[]},{\"report\":5,\"points\":[],\"changes\":[{\"label\":\"Sosta del terzo tiro rifatta\",\"kind\":\"novita\",\"quote\":\"Hanno sostituito la sosta del terzo tiro, adesso è con due fix nuovi\"}]},{\"report\":6,\"points\":[{\"label\":\"Doppie da 30 m\",\"quote\":\"le doppie da 30 m vanno bene\"},{\"label\":\"Corda incastrata nel diedro\",\"quote\":\"la terza corda si incastra facilmente nel diedro\"}],\"changes\":[]},{\"report\":7,\"points\":[{\"label\":\"Avvicinamento lungo\",\"quote\":\"Avvicinamento lungo, quasi un'ora e mezza di pietraia\"},{\"label\":\"Ne vale la pena\",\"quote\":\"Ne vale la pena\"}],\"changes\":[]},{\"report\":8,\"points\":[{\"label\":\"Blocco instabile\",\"quote\":\"blocco instabile all'uscita del L5, si muove se lo tiri\"}],\"changes\":[{\"label\":\"Blocco instabile sul L5\",\"kind\":\"attenzione\",\"quote\":\"blocco instabile all'uscita del L5, si muove se lo tiri\"}]},{\"report\":9,\"points\":[{\"label\":\"Avvicinamento lungo\",\"quote\":\"L'avvicinamento è lunghetto\"},{\"label\":\"Sentiero segnato\",\"quote\":\"il sentiero è segnato\"},{\"label\":\"Via logica\",\"quote\":\"Via bella e logica\"},{\"label\":\"Roccia compatta\",\"quote\":\"roccia compatta\"},{\"label\":\"Protezioni da integrare sul L4\",\"quote\":\"protezioni da integrare sul L4\"}],\"changes\":[]}]}"
        }
       ],
       "usage": {
        "input_tokens": 1816,
-       "output_tokens": 2622,
+       "output_tokens": 2827,
        "cache_creation_input_tokens": 0,
        "cache_read_input_tokens": 0
       }
      }
     },
     {
-     "key": "029825c960327d33372f0a04f2e86a1e",
+     "key": "34609b1a01b2d8952ba8d24bdcf27089",
      "step": "read",
      "model": "claude-haiku-5-5",
-     "latencyMs": 7880,
+     "latencyMs": 10827,
      "message": {
       "model": "claude-haiku-5-5",
       "stop_reason": "end_turn",
       "content": [
        {
         "type": "text",
-        "text": "{\"themes\":[{\"label\":\"Roccia buona\",\"points\":[\"1.1\",\"2.5\",\"9.4\"]},{\"label\":\"Soste buone\",\"points\":[\"1.2\",\"2.4\"]},{\"label\":\"Doppie comode\",\"points\":[\"1.3\"]},{\"label\":\"Tiro chiave L4\",\"points\":[\"2.1\"]},{\"label\":\"Traverso esposto\",\"points\":[\"2.2\"]},{\"label\":\"Friend necessari\",\"points\":[\"2.3\",\"3.2\"]},{\"label\":\"Traverso più duro\",\"points\":[\"3.1\"]},{\"label\":\"Coda al mattino\",\"points\":[\"4.1\"]},{\"label\":\"Roccia discreta\",\"points\":[\"4.2\"]},{\"label\":\"Primo tiro marcio\",\"points\":[\"4.3\"]},{\"label\":\"Doppie da 30 m\",\"points\":[\"6.1\"]},{\"label\":\"Corda incastrata nel diedro\",\"points\":[\"6.2\"]},{\"label\":\"Avvicinamento lungo\",\"points\":[\"7.1\",\"9.1\"]},{\"label\":\"Ne vale la pena\",\"points\":[\"7.2\"]},{\"label\":\"Sentiero segnato\",\"points\":[\"9.2\"]},{\"label\":\"Via bella e logica\",\"points\":[\"9.3\"]},{\"label\":\"Protezioni da integrare\",\"points\":[\"9.5\"]}],\"flags\":[{\"label\":\"Sosta terzo tiro sostituita\",\"kind\":\"novita\",\"changes\":[\"5.1\"]},{\"label\":\"Blocco instabile uscita L5\",\"kind\":\"attenzione\",\"changes\":[\"8.1\"]}]}"
+        "text": "{\"themes\":[{\"label\":\"Via stupenda\",\"points\":[\"1.1\"]},{\"label\":\"Roccia eccellente\",\"points\":[\"1.2\"]},{\"label\":\"Soste attrezzate\",\"points\":[\"1.3\"]},{\"label\":\"Doppie comode\",\"points\":[\"1.4\"]},{\"label\":\"Tiro chiave L4\",\"points\":[\"2.1\"]},{\"label\":\"Traverso esposto\",\"points\":[\"2.2\"]},{\"label\":\"Friend necessari\",\"points\":[\"2.3\",\"3.2\"]},{\"label\":\"Soste buone\",\"points\":[\"2.4\"]},{\"label\":\"Roccia bella\",\"points\":[\"2.5\"]},{\"label\":\"Traverso più duro del grado\",\"points\":[\"3.1\"]},{\"label\":\"Coda sulla via\",\"points\":[\"4.1\"]},{\"label\":\"Roccia discreta\",\"points\":[\"4.2\"]},{\"label\":\"Primo tiro marcio\",\"points\":[\"4.3\"]},{\"label\":\"Doppie da 30 m sufficienti\",\"points\":[\"6.1\"]},{\"label\":\"Corda incastrata nel diedro\",\"points\":[\"6.2\"]},{\"label\":\"Avvicinamento lungo\",\"points\":[\"7.1\",\"9.1\"]},{\"label\":\"Ne vale la pena\",\"points\":[\"7.2\"]},{\"label\":\"Blocco instabile\",\"points\":[\"8.1\"]},{\"label\":\"Sentiero segnato\",\"points\":[\"9.2\"]},{\"label\":\"Via logica\",\"points\":[\"9.3\"]},{\"label\":\"Roccia compatta\",\"points\":[\"9.4\"]},{\"label\":\"Protezioni da integrare sul L4\",\"points\":[\"9.5\"]}],\"flags\":[{\"label\":\"Sosta del terzo tiro rifatta\",\"kind\":\"novita\",\"changes\":[\"5.1\"]},{\"label\":\"Blocco instabile sul L5\",\"kind\":\"attenzione\",\"changes\":[\"8.1\"]}]}"
        }
       ],
       "usage": {
-       "input_tokens": 1740,
-       "output_tokens": 1621,
+       "input_tokens": 1794,
+       "output_tokens": 2688,
        "cache_creation_input_tokens": 0,
        "cache_read_input_tokens": 0
       }
      }
     },
     {
-     "key": "5af366d97b983888f1b740f9ad257719",
+     "key": "35fe876b0bb3c04765a7e088db890e95",
      "step": "merge",
      "model": "claude-sonnet-5-5",
-     "latencyMs": 1103,
+     "latencyMs": 1762,
      "message": {
       "model": "claude-sonnet-5-5",
       "stop_reason": "end_turn",
       "content": [
        {
         "type": "text",
-        "text": "{\"groups\":[]}"
+        "text": "{\"groups\":[{\"label\":\"Roccia bella\",\"themes\":[2,9]},{\"label\":\"Soste buone\",\"themes\":[3,8]},{\"label\":\"Via stupenda\",\"themes\":[1,17,20]}]}"
        }
       ],
       "usage": {
-       "input_tokens": 1625,
-       "output_tokens": 10,
+       "input_tokens": 1945,
+       "output_tokens": 74,
        "cache_creation_input_tokens": 0,
        "cache_read_input_tokens": 0
       }
      }
     },
     {
-     "key": "5ff59339a0f38afdc9039294cd27d451",
+     "key": "e5d52efbd739de505a8e27d9daa86b6f",
      "step": "check",
      "model": "claude-sonnet-5-5",
-     "latencyMs": 10793,
+     "latencyMs": 8326,
      "message": {
       "model": "claude-sonnet-5-5",
       "stop_reason": "end_turn",
       "content": [
        {
         "type": "text",
-        "text": "{\"themes\":[{\"from\":1,\"label\":\"Roccia buona\",\"quotes\":[1,2,3]},{\"from\":2,\"label\":\"Soste buone\",\"quotes\":[2]},{\"from\":3,\"label\":\"Doppie comode\",\"quotes\":[1]},{\"from\":4,\"label\":\"Tiro chiave L4\",\"quotes\":[1]},{\"from\":5,\"label\":\"Traverso esposto\",\"quotes\":[1]},{\"from\":6,\"label\":\"Friend necessari\",\"quotes\":[1,2]},{\"from\":7,\"label\":\"Traverso più duro\",\"quotes\":[1]},{\"from\":8,\"label\":\"Coda al mattino\",\"quotes\":[1]},{\"from\":9,\"label\":\"Roccia discreta\",\"quotes\":[1]},{\"from\":10,\"label\":\"Primo tiro marcio\",\"quotes\":[1]},{\"from\":11,\"label\":\"Doppie da 30 m\",\"quotes\":[1]},{\"from\":12,\"label\":\"Corda incastrata nel diedro\",\"quotes\":[1]},{\"from\":13,\"label\":\"Avvicinamento lungo\",\"quotes\":[1,2]},{\"from\":14,\"label\":\"Ne vale la pena\",\"quotes\":[1]},{\"from\":15,\"label\":\"Sentiero segnato\",\"quotes\":[1]},{\"from\":16,\"label\":\"Via bella e logica\",\"quotes\":[1]},{\"from\":17,\"label\":\"Protezioni da integrare\",\"quotes\":[1]}],\"flags\":[{\"from\":1,\"label\":\"Sosta terzo tiro sostituita\",\"kind\":\"novita\",\"quotes\":[1]},{\"from\":2,\"label\":\"Blocco instabile uscita L5\",\"kind\":\"attenzione\",\"quotes\":[1]}]}"
+        "text": "{\"themes\":[{\"from\":1,\"label\":\"Via stupenda\",\"quotes\":[1,2,3]},{\"from\":2,\"label\":\"Roccia bella\",\"quotes\":[1,2]},{\"from\":3,\"label\":\"Soste buone\",\"quotes\":[1,2]},{\"from\":4,\"label\":\"Doppie comode\",\"quotes\":[1]},{\"from\":5,\"label\":\"Tiro chiave L4\",\"quotes\":[1]},{\"from\":6,\"label\":\"Traverso esposto\",\"quotes\":[1]},{\"from\":7,\"label\":\"Friend necessari\",\"quotes\":[1,2]},{\"from\":8,\"label\":\"Traverso più duro del grado\",\"quotes\":[1]},{\"from\":9,\"label\":\"Coda sulla via\",\"quotes\":[1]},{\"from\":10,\"label\":\"Roccia discreta\",\"quotes\":[1]},{\"from\":11,\"label\":\"Primo tiro marcio\",\"quotes\":[1]},{\"from\":12,\"label\":\"Doppie da 30 m sufficienti\",\"quotes\":[1]},{\"from\":13,\"label\":\"Corda incastrata nel diedro\",\"quotes\":[1]},{\"from\":14,\"label\":\"Avvicinamento lungo\",\"quotes\":[1,2]},{\"from\":15,\"label\":\"Blocco instabile\",\"quotes\":[1]},{\"from\":16,\"label\":\"Sentiero segnato\",\"quotes\":[1]},{\"from\":17,\"label\":\"Roccia compatta\",\"quotes\":[1]},{\"from\":18,\"label\":\"Protezioni da integrare sul L4\",\"quotes\":[1]}],\"flags\":[{\"from\":1,\"label\":\"Sosta del terzo tiro rifatta\",\"kind\":\"novita\",\"quotes\":[1]},{\"from\":2,\"label\":\"Blocco instabile sul L5\",\"kind\":\"attenzione\",\"quotes\":[1]}]}"
        }
       ],
       "usage": {
-       "input_tokens": 1979,
-       "output_tokens": 1455,
+       "input_tokens": 2218,
+       "output_tokens": 1217,
        "cache_creation_input_tokens": 0,
        "cache_read_input_tokens": 0
       }
@@ -192,11 +192,11 @@
     }
    ],
    "stepMs": {
-    "read": 17674,
-    "merge": 1103,
-    "check": 10793
+    "read": 21582,
+    "merge": 1762,
+    "check": 8326
    },
-   "wallMs": 29571
+   "wallMs": 31671
   },
   {
    "calls": [
@@ -204,85 +204,85 @@
      "key": "a0b55c98e4aae6e7f9a38ba8ee78a5a7",
      "step": "read",
      "model": "claude-haiku-5-5",
-     "latencyMs": 10256,
+     "latencyMs": 10421,
      "message": {
       "model": "claude-haiku-5-5",
       "stop_reason": "end_turn",
       "content": [
        {
         "type": "text",
-        "text": "{\"reports\":[{\"report\":1,\"points\":[{\"label\":\"Via stupenda\",\"quote\":\"Via stupenda\"},{\"label\":\"Roccia eccellente\",\"quote\":\"roccia da favola su tutto lo spigolo\"},{\"label\":\"Soste attrezzate\",\"quote\":\"Soste attrezzate con catena e anello\"},{\"label\":\"Doppie comode\",\"quote\":\"calata in doppia comoda\"}],\"changes\":[]},{\"report\":2,\"points\":[{\"label\":\"Tiro L4 impegnativo\",\"quote\":\"L4 è il tiro chiave\"},{\"label\":\"Traverso esposto\",\"quote\":\"un traverso esposto su protezioni lunghe\"},{\"label\":\"Portare friend medi\",\"quote\":\"portare friend medi\"},{\"label\":\"Soste buone\",\"quote\":\"Soste buone\"},{\"label\":\"Roccia buona\",\"quote\":\"roccia bella\"}],\"changes\":[]},{\"report\":3,\"points\":[{\"label\":\"Traverso più duro del grado\",\"quote\":\"ël travers a l'é pì dur che 'l grad\"},{\"label\":\"Friend indispensabili\",\"quote\":\"Friend indispensabili\"}],\"changes\":[]},{\"report\":4,\"points\":[{\"label\":\"Via affollata\",\"quote\":\"per evitare la coda\"},{\"label\":\"Roccia buona\",\"quote\":\"Roccia ok\"},{\"label\":\"Primo tiro marcio\",\"quote\":\"il primo tiro è un po' marcio\"}],\"changes\":[]},{\"report\":5,\"points\":[],\"changes\":[{\"label\":\"Sosta terzo tiro rifatta\",\"kind\":\"novita\",\"quote\":\"Hanno sostituito la sosta del terzo tiro, adesso è con due fix nuovi\"}]},{\"report\":6,\"points\":[{\"label\":\"Doppie da 30 m\",\"quote\":\"le doppie da 30 m vanno bene\"},{\"label\":\"Corda incastrata nel diedro\",\"quote\":\"la terza corda si incastra facilmente nel diedro\"}],\"changes\":[]},{\"report\":7,\"points\":[{\"label\":\"Avvicinamento lungo\",\"quote\":\"Avvicinamento lungo, quasi un'ora e mezza di pietraia\"},{\"label\":\"Vale la pena\",\"quote\":\"Ne vale la pena\"}],\"changes\":[]},{\"report\":8,\"points\":[],\"changes\":[{\"label\":\"Blocco instabile all'uscita L5\",\"kind\":\"attenzione\",\"quote\":\"attenzione blocco instabile all'uscita del L5, si muove se lo tiri\"}]},{\"report\":9,\"points\":[{\"label\":\"Avvicinamento lungo\",\"quote\":\"L'avvicinamento è lunghetto\"},{\"label\":\"Sentiero segnato\",\"quote\":\"il sentiero è segnato\"},{\"label\":\"Via bella e logica\",\"quote\":\"Via bella e logica\"},{\"label\":\"Roccia compatta\",\"quote\":\"roccia compatta\"},{\"label\":\"Protezioni da integrare sul L4\",\"quote\":\"protezioni da integrare sul L4\"}],\"changes\":[]}]}"
+        "text": "{\"reports\":[{\"report\":1,\"points\":[{\"label\":\"Roccia eccellente\",\"quote\":\"roccia da favola su tutto lo spigolo\"},{\"label\":\"Soste attrezzate\",\"quote\":\"Soste attrezzate con catena e anello\"},{\"label\":\"Doppie comode\",\"quote\":\"calata in doppia comoda\"}],\"changes\":[]},{\"report\":2,\"points\":[{\"label\":\"L4 tiro chiave\",\"quote\":\"L4 è il tiro chiave, un traverso esposto\"},{\"label\":\"Protezioni lunghe L4\",\"quote\":\"protezioni lunghe: portare friend medi\"},{\"label\":\"Soste buone\",\"quote\":\"Soste buone\"},{\"label\":\"Roccia buona\",\"quote\":\"roccia bella\"}],\"changes\":[]},{\"report\":3,\"points\":[{\"label\":\"Traverso L4 duro\",\"quote\":\"ël travers a l'é pì dur che 'l grad\"},{\"label\":\"Friend necessari L4\",\"quote\":\"Friend indispensabili\"}],\"changes\":[]},{\"report\":4,\"points\":[{\"label\":\"Coda frequente\",\"quote\":\"per evitare la coda\"},{\"label\":\"Roccia discreta\",\"quote\":\"Roccia ok\"},{\"label\":\"Primo tiro marcio\",\"quote\":\"il primo tiro è un po' marcio\"}],\"changes\":[{\"label\":\"Primo tiro marcio\",\"kind\":\"attenzione\",\"quote\":\"il primo tiro è un po' marcio\"}]},{\"report\":5,\"points\":[],\"changes\":[{\"label\":\"Sosta L3 rifatta\",\"kind\":\"novita\",\"quote\":\"Hanno sostituito la sosta del terzo tiro, adesso è con due fix nuovi\"}]},{\"report\":6,\"points\":[{\"label\":\"Doppie da 30 m\",\"quote\":\"le doppie da 30 m vanno bene\"},{\"label\":\"Corda incastrata nel diedro\",\"quote\":\"la terza corda si incastra facilmente nel diedro\"}],\"changes\":[]},{\"report\":7,\"points\":[{\"label\":\"Avvicinamento lungo\",\"quote\":\"Avvicinamento lungo, quasi un'ora e mezza di pietraia\"},{\"label\":\"Via che ripaga\",\"quote\":\"Ne vale la pena\"}],\"changes\":[]},{\"report\":8,\"points\":[{\"label\":\"Blocco instabile L5\",\"quote\":\"blocco instabile all'uscita del L5\"}],\"changes\":[{\"label\":\"Blocco instabile L5\",\"kind\":\"attenzione\",\"quote\":\"attenzione blocco instabile all'uscita del L5, si muove se lo tiri\"}]},{\"report\":9,\"points\":[{\"label\":\"Avvicinamento lungo\",\"quote\":\"L'avvicinamento è lunghetto\"},{\"label\":\"Sentiero segnato\",\"quote\":\"il sentiero è segnato\"},{\"label\":\"Via bella e logica\",\"quote\":\"Via bella e logica\"},{\"label\":\"Roccia compatta\",\"quote\":\"roccia compatta\"},{\"label\":\"Protezioni da integrare L4\",\"quote\":\"protezioni da integrare sul L4\"}],\"changes\":[]}]}"
        }
       ],
       "usage": {
        "input_tokens": 1816,
-       "output_tokens": 2558,
+       "output_tokens": 2630,
        "cache_creation_input_tokens": 0,
        "cache_read_input_tokens": 0
       }
      }
     },
     {
-     "key": "479603628430e11ab6593d9d25b9cfe2",
+     "key": "74f64834ca2a892994263904e105f347",
      "step": "read",
      "model": "claude-haiku-5-5",
-     "latencyMs": 7530,
+     "latencyMs": 10194,
      "message": {
       "model": "claude-haiku-5-5",
       "stop_reason": "end_turn",
       "content": [
        {
         "type": "text",
-        "text": "{\"themes\":[{\"label\":\"Via stupenda\",\"points\":[\"1.1\"]},{\"label\":\"Roccia eccellente\",\"points\":[\"1.2\"]},{\"label\":\"Roccia buona\",\"points\":[\"2.5\",\"4.2\"]},{\"label\":\"Roccia compatta\",\"points\":[\"9.4\"]},{\"label\":\"Soste attrezzate\",\"points\":[\"1.3\"]},{\"label\":\"Soste buone\",\"points\":[\"2.4\"]},{\"label\":\"Doppie comode\",\"points\":[\"1.4\"]},{\"label\":\"Doppie da 30 m\",\"points\":[\"6.1\"]},{\"label\":\"Tiro L4 impegnativo\",\"points\":[\"2.1\"]},{\"label\":\"Traverso esposto\",\"points\":[\"2.2\"]},{\"label\":\"Traverso più duro del grado\",\"points\":[\"3.1\"]},{\"label\":\"Friend indispensabili\",\"points\":[\"2.3\",\"3.2\"]},{\"label\":\"Via affollata\",\"points\":[\"4.1\"]},{\"label\":\"Primo tiro marcio\",\"points\":[\"4.3\"]},{\"label\":\"Corda incastrata nel diedro\",\"points\":[\"6.2\"]},{\"label\":\"Avvicinamento lungo\",\"points\":[\"7.1\",\"9.1\"]},{\"label\":\"Vale la pena\",\"points\":[\"7.2\"]},{\"label\":\"Sentiero segnato\",\"points\":[\"9.2\"]},{\"label\":\"Via bella e logica\",\"points\":[\"9.3\"]},{\"label\":\"Protezioni da integrare sul L4\",\"points\":[\"9.5\"]}],\"flags\":[{\"label\":\"Sosta terzo tiro rifatta\",\"kind\":\"novita\",\"changes\":[\"5.1\"]},{\"label\":\"Blocco instabile all'uscita L5\",\"kind\":\"attenzione\",\"changes\":[\"8.1\"]}]}"
+        "text": "{\"themes\":[{\"label\":\"Roccia eccellente\",\"points\":[\"1.1\"]},{\"label\":\"Soste attrezzate\",\"points\":[\"1.2\"]},{\"label\":\"Doppie comode\",\"points\":[\"1.3\"]},{\"label\":\"Tiro chiave L4\",\"points\":[\"2.1\"]},{\"label\":\"Friend necessari L4\",\"points\":[\"2.2\",\"3.2\"]},{\"label\":\"Soste buone\",\"points\":[\"2.3\"]},{\"label\":\"Roccia buona\",\"points\":[\"2.4\"]},{\"label\":\"Traverso L4 duro\",\"points\":[\"3.1\"]},{\"label\":\"Coda frequente\",\"points\":[\"4.1\"]},{\"label\":\"Roccia discreta\",\"points\":[\"4.2\"]},{\"label\":\"Primo tiro marcio\",\"points\":[\"4.3\"]},{\"label\":\"Doppie da 30 m\",\"points\":[\"6.1\"]},{\"label\":\"Corda incastrata nel diedro\",\"points\":[\"6.2\"]},{\"label\":\"Avvicinamento lungo\",\"points\":[\"7.1\",\"9.1\"]},{\"label\":\"Via che ripaga\",\"points\":[\"7.2\"]},{\"label\":\"Blocco instabile L5\",\"points\":[\"8.1\"]},{\"label\":\"Sentiero segnato\",\"points\":[\"9.2\"]},{\"label\":\"Via bella e logica\",\"points\":[\"9.3\"]},{\"label\":\"Roccia compatta\",\"points\":[\"9.4\"]},{\"label\":\"Protezioni da integrare L4\",\"points\":[\"9.5\"]}],\"flags\":[{\"label\":\"Primo tiro marcio\",\"kind\":\"attenzione\",\"changes\":[\"4.1\"]},{\"label\":\"Blocco instabile L5\",\"kind\":\"attenzione\",\"changes\":[\"8.1\"]},{\"label\":\"Sosta L3 rifatta\",\"kind\":\"novita\",\"changes\":[\"5.1\"]}]}"
        }
       ],
       "usage": {
-       "input_tokens": 1760,
-       "output_tokens": 1964,
+       "input_tokens": 1789,
+       "output_tokens": 2397,
        "cache_creation_input_tokens": 0,
        "cache_read_input_tokens": 0
       }
      }
     },
     {
-     "key": "ca4f032f5f1460217fa1d248a17cfe03",
+     "key": "c452042d92910f841ef0b5bf7674fdbe",
      "step": "merge",
      "model": "claude-sonnet-5-5",
-     "latencyMs": 2045,
+     "latencyMs": 1577,
      "message": {
       "model": "claude-sonnet-5-5",
       "stop_reason": "end_turn",
       "content": [
        {
         "type": "text",
-        "text": "{\"groups\":[{\"label\":\"Roccia buona\",\"themes\":[2,3]},{\"label\":\"Soste buone\",\"themes\":[5,6]},{\"label\":\"Via stupenda\",\"themes\":[1,19]}]}"
+        "text": "{\"groups\":[{\"label\":\"Roccia buona\",\"themes\":[1,7]},{\"label\":\"Soste buone\",\"themes\":[2,6]},{\"label\":\"Friend necessari L4\",\"themes\":[5,20]},{\"label\":\"Tiro chiave L4\",\"themes\":[4,8]}]}"
        }
       ],
       "usage": {
-       "input_tokens": 1664,
-       "output_tokens": 72,
+       "input_tokens": 1900,
+       "output_tokens": 98,
        "cache_creation_input_tokens": 0,
        "cache_read_input_tokens": 0
       }
      }
     },
     {
-     "key": "bf76efb8cd4860f295aeacbc303a2dee",
+     "key": "cafe0ec6439075ff52bc1564913a6514",
      "step": "check",
      "model": "claude-sonnet-5-5",
-     "latencyMs": 9687,
+     "latencyMs": 12386,
      "message": {
       "model": "claude-sonnet-5-5",
       "stop_reason": "end_turn",
       "content": [
        {
         "type": "text",
-        "text": "{\"themes\":[{\"from\":1,\"label\":\"Via stupenda\",\"quotes\":[1,2]},{\"from\":2,\"label\":\"Roccia buona\",\"quotes\":[1,2,3]},{\"from\":3,\"label\":\"Roccia compatta\",\"quotes\":[1]},{\"from\":4,\"label\":\"Soste buone\",\"quotes\":[2]},{\"from\":5,\"label\":\"Doppie comode\",\"quotes\":[1]},{\"from\":6,\"label\":\"Doppie da 30 m\",\"quotes\":[1]},{\"from\":7,\"label\":\"Tiro L4 impegnativo\",\"quotes\":[1]},{\"from\":8,\"label\":\"Traverso esposto\",\"quotes\":[1]},{\"from\":9,\"label\":\"Traverso più duro del grado\",\"quotes\":[1]},{\"from\":10,\"label\":\"Friend indispensabili\",\"quotes\":[2]},{\"from\":11,\"label\":\"Via affollata\",\"quotes\":[1]},{\"from\":12,\"label\":\"Primo tiro marcio\",\"quotes\":[1]},{\"from\":13,\"label\":\"Corda incastrata nel diedro\",\"quotes\":[1]},{\"from\":14,\"label\":\"Avvicinamento lungo\",\"quotes\":[1,2]},{\"from\":15,\"label\":\"Vale la pena\",\"quotes\":[1]},{\"from\":16,\"label\":\"Sentiero segnato\",\"quotes\":[1]},{\"from\":17,\"label\":\"Protezioni da integrare sul L4\",\"quotes\":[1]}],\"flags\":[{\"from\":1,\"label\":\"Sosta terzo tiro rifatta\",\"kind\":\"novita\",\"quotes\":[1]},{\"from\":2,\"label\":\"Blocco instabile all'uscita L5\",\"kind\":\"attenzione\",\"quotes\":[1]}]}"
+        "text": "{\"themes\":[{\"from\":1,\"label\":\"Roccia buona\",\"quotes\":[1,2]},{\"from\":2,\"label\":\"Soste buone\",\"quotes\":[1,2]},{\"from\":3,\"label\":\"Doppie comode\",\"quotes\":[1]},{\"from\":4,\"label\":\"Traverso impegnativo\",\"quotes\":[1,2]},{\"from\":5,\"label\":\"Servono protezioni proprie\",\"quotes\":[1,2,3]},{\"from\":6,\"label\":\"Coda frequente\",\"quotes\":[1]},{\"from\":7,\"label\":\"Roccia discreta\",\"quotes\":[1]},{\"from\":8,\"label\":\"Primo tiro marcio\",\"quotes\":[1]},{\"from\":9,\"label\":\"Doppie da 30 m\",\"quotes\":[1]},{\"from\":10,\"label\":\"Corda incastrata nel diedro\",\"quotes\":[1]},{\"from\":11,\"label\":\"Avvicinamento lungo\",\"quotes\":[1,2]},{\"from\":12,\"label\":\"Via che ripaga\",\"quotes\":[1]},{\"from\":13,\"label\":\"Blocco instabile L5\",\"quotes\":[1]},{\"from\":14,\"label\":\"Sentiero segnato\",\"quotes\":[1]},{\"from\":15,\"label\":\"Via bella e logica\",\"quotes\":[1]},{\"from\":16,\"label\":\"Roccia compatta\",\"quotes\":[1]}],\"flags\":[{\"from\":2,\"label\":\"Blocco instabile L5\",\"kind\":\"attenzione\",\"quotes\":[1]},{\"from\":3,\"label\":\"Sosta L3 rifatta\",\"kind\":\"novita\",\"quotes\":[1]}]}"
        }
       ],
       "usage": {
-       "input_tokens": 1991,
-       "output_tokens": 1444,
+       "input_tokens": 2191,
+       "output_tokens": 1685,
        "cache_creation_input_tokens": 0,
        "cache_read_input_tokens": 0
       }
@@ -290,11 +290,11 @@
     }
    ],
    "stepMs": {
-    "read": 17786,
-    "merge": 2046,
-    "check": 9687
+    "read": 20616,
+    "merge": 1577,
+    "check": 12386
    },
-   "wallMs": 29519
+   "wallMs": 34579
   }
  ]
 }
