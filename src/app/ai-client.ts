@@ -386,6 +386,12 @@ const CHECK_SYSTEM_PROMPT =
   + 'does say it: "spit vicini" says "Chiodatura ravvicinata". A quote that says none of the '
   + 'label is left out: "giornata estiva" does not say "Falesia ombreggiata". Judge only the '
   + 'quoted words, not what the report might have said around them.\n\n'
+  + 'A label can be narrower than its quotes when they all make one point. Then keep every quote '
+  + 'and give the group a broader label they all say, rather than leaving quotes out: "Roccia '
+  + 'compatta" with the quotes "roccia compatta", "calcare splendido" and "che roccia, ragazzi" '
+  + 'becomes "Roccia buona"; "Caldo a luglio" with "sudato fradicio al primo rinvio", "in agosto impossibile" and "pietra '
+  + 'rovente" becomes "Troppo caldo d\'estate". Leave a quote out only when it says none of what '
+  + 'the others say.\n\n'
   + 'Two themes that say the same thing in other words are one theme: give them the same label, '
   + 'word for word, and they are merged. "Bel posto", "Ambiente bello" and "Falesia bella" are one '
   + 'theme; "Falesia ombrosa" and "Falesia fresca" are two, shade and coolness. The same goes for '
@@ -514,6 +520,12 @@ const MERGE_SYSTEM_PROMPT =
   + '"Roccia ottima" and "Calcare ottimo" are one; "Bel posto", "Bella falesia", "Posto bello" and '
   + '"Falesia piacevole" are one; "Chiodatura ottima", "Chiodatura buona" and "Attrezzatura buona" '
   + 'are one; "Ben curata", "Falesia in ordine" and "Attrezzatura in ordine" are one.\n\n'
+  + 'What the place is like at a time of the year, of the week or of the day is one theme however '
+  + 'it is put, whether a label names the season or only its quotes do: "Rovente a luglio", "Roccia '
+  + 'che scotta" and "Troppo caldo in estate" are one, heat in summer; "Mite in pieno inverno" and '
+  + '"Sole tiepido a gennaio" are one; "Deserta nei feriali" and "Si sta tranquilli dal lunedì" are '
+  + 'one; "Piena la domenica" and "Coda nei festivi" are one. Who the place suits, likewise: "Ideale '
+  + 'per chi inizia" and "Buona per imparare" are one.\n\n'
   + 'Keep apart only what a climber would read as different: opposite things ("Roccia buona" and '
   + '"Roccia sporca"; "Gradi generosi" and "Gradi stretti"), a fact and an opinion about the same '
   + 'subject ("Chiodatura ravvicinata", how close the bolts are, and "Chiodatura ottima", how good '
@@ -521,8 +533,9 @@ const MERGE_SYSTEM_PROMPT =
   + 'soleggiata"; a named sector and another). A precise fact is not merged into a broader one: '
   + '"Tiri di media lunghezza" is not "Tiri corti", "Tutti 6a" is not "Gradi giusti", "Tiri puliti" '
   + 'is not "Vie belle". A weaker or stronger opinion is not the same opinion: "Falesia discreta" '
-  + '(so-so) is not "Bel posto". Use the quotes to tell what a label means when it is unclear, and '
-  + 'when in doubt keep two themes apart.\n\n'
+  + '(so-so) is not "Bel posto". Use the quotes to tell what a label means when it is unclear. Two '
+  + 'themes that would tell a climber the same thing are one, even in quite different words; keep '
+  + 'them apart only for one of the differences above.\n\n'
   + 'For each group give the numbers of its themes and the label to keep: one of the group\'s own '
   + 'labels, word for word, the plainest and most general. Return only groups of two or more.'
 
@@ -530,9 +543,10 @@ const MERGE_SYSTEM_PROMPT =
  * Sonnet, as the check: deciding that two names mean one thing is the same
  * kind of judgment, and Haiku is the step that named them twice. The input is
  * short — a name and a few quotes per theme — so this costs a few cents on the
- * busiest crag. Room for adaptive thinking and a few dozen groups.
+ * busiest crag. Room for adaptive thinking and a few dozen groups: 16000 was
+ * cut off once on a 21-report crag, so it has the check's ceiling.
  */
-const MERGE_MAX_TOKENS = 16000
+const MERGE_MAX_TOKENS = 32000
 
 function mergeThemes(client: ModelClient): MergeThemes {
   return async (input: MergeInput): Promise<MergeResult> => {
